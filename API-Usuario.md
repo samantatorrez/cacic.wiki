@@ -26,3 +26,13 @@ Elimina el usuario correspondiente al id brindado
 ### Resultados
 * 200 - ok
 * 400 - No existe ese usuario
+
+## PUT /usuarios/{idUsuario}
+Body: {String nombre;String apellido;String rol;String lugarTrabajo;String nombreUsuario;String contrasenia;String temas;String fechaNac;String domicilio;int codPostal}
+
+Actualiza un usuario dado su id
+ 
+### Resultados
+* 200 - ok + Json
+* 400 - No se encontro el usuario pasado.
+* 400 - Error al actualizar el usuario en la base
