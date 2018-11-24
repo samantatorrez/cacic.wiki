@@ -22,5 +22,6 @@ En este diagrama se muestra la relación que existe entre los paquetes, de forma
 ### Diagrama de Modulos
 
 ***
+En este diagrama se muestra la organización general de la aplicación.
 
 ![Diagrama de modulos](https://github.com/samantatorrez/cacic/blob/definitivo/Diagrama%20de%20modulos.png)
