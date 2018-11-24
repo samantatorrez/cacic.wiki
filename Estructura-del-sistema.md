@@ -1,0 +1,1 @@
+En esta seccion se mostrará, a traves de diagramas, como esta armado la aplicación.
