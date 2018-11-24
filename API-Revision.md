@@ -24,7 +24,7 @@ Dado un revisor(idRevisor) y un trabajo(idTrabajo), este request asocia un traba
 * 400 - Revisión inválida
 * 400 - No se pudo realizar el alta de la revisión
 
-## GET /revisiones/{idRevision}
+## DELETE /revisiones/{idRevision}
 Elimina la revisión correspondiente al id brindado
 ### Resultados
 * 200 - ok
