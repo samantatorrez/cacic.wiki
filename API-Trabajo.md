@@ -27,3 +27,29 @@ Elimina el trabajo correspondiente al id brindado
 * 400 - No existe el trabajo que se desea eliminar
 * 400 - Error al eliminar el trabajo de la base
 
+## GET /trabajos/evaluador/{idEvaluador}
+Devuelve los trabajos correspondientes al evaluador dado
+### Resultados
+* 200 - ok + Json
+* 400 - Error al intentar obtener los trabajos
+
+## GET /trabajos/evaluador/{idEvaluador}/rango
+QueryParams {Long desde, Long hasta}
+
+Devuelve los trabajos correspondientes  al evaluador dado y un rango de fechas
+### Resultados
+* 200 - ok + Json
+* 400 - Error al intentar obtener los trabajos
+
+## GET /trabajos/autor/{idAutor}
+Devuelve los trabajos correspondientes a un autor dado
+### Resultados
+* 200 - ok + Json
+* 400 - Error al intentar obtener los trabajos
+
+## GET /trabajos/autor/{autorId}/revisor/{revisorId}/area/{area}
+Devuelve los trabajos correspondientes a un autor, revisor y área dadas
+### Resultados
+* 200 - ok + Json
+* 400 - Error al intentar obtener los trabajo
+
